@@ -1,0 +1,5 @@
+Bill Breakdown:
+tomato: $3.99
+milk: $9.99
+Tip: $2.00
+Total: $15.98
